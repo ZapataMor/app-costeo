@@ -42,7 +42,7 @@ php artisan serve      # http://localhost:8000
 
 | Correo | Hospital (tenant) |
 |---|---|
-| `admin@sanrafael.test` | Hospital San Rafael de Maicao `[SEMILLA]` — dataset completo (~38 cirugías) |
+| `admin@sanrafael.test` | Hospital San José de Maicao `[SEMILLA]` — dataset completo (~38 cirugías) |
 | `admin@riohacha.test` | Hospital Nuestra Señora de Riohacha `[SEMILLA]` — dataset pequeño, con factor de costos indirectos 12 % |
 
 > Todos los datos sembrados son **ficticios** y están marcados con `[SEMILLA]`.

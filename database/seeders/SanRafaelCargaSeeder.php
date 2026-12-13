@@ -18,7 +18,7 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Carga de volumen de la Capa 1 para el Hospital San Rafael de Maicao.
+ * Carga de volumen de la Capa 1 para el Hospital San José de Maicao.
  *
  * Amplía el catálogo [SEMILLA] con un hospital de mediana complejidad
  * dimensionado con sentido común —cinco salas y el personal, los equipos y el

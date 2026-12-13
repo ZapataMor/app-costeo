@@ -26,7 +26,7 @@ class HospitalSeeder extends Seeder
     public const HOSPITALES = [
         [
             'nit' => '800100200-1',
-            'nombre' => 'Hospital San Rafael de Maicao',
+            'nombre' => 'Hospital San José de Maicao',
             'nivel_complejidad' => 'media',
             'municipio' => 'Maicao',
             'departamento' => 'La Guajira',

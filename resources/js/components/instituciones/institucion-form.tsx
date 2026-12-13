@@ -68,7 +68,7 @@ export function InstitucionForm({
                                     name="nombre"
                                     required
                                     defaultValue={institucion?.nombre ?? ''}
-                                    placeholder="p. ej. Hospital San Rafael de Maicao"
+                                    placeholder="p. ej. Hospital San José de Maicao"
                                 />
                                 <InputError message={errors.nombre} />
                             </div>
